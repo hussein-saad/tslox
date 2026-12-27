@@ -14,14 +14,23 @@
     "build": "tsc",
     "start": "node dist/lox.js",
     "test": "pnpm build && node scripts/run-tests.js",
-    "pack": "pnpm build && pnpm pack --pack-destination build"
+    "pack": "pnpm build && pnpm pack --pack-destination build",
+    "playground": "vite --config playground/vite.config.mts",
+    "build:playground": "vite build --config playground/vite.config.mts",
+    "typecheck:playground": "tsc -p playground/tsconfig.json"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@11.7.0",
   "devDependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
+    "@lezer/highlight": "^1.2.5",
     "@types/node": "^24.3.1",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.2",
+    "vite": "^8.4.6"
   }
 }

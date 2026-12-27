@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14161b" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237aa2f7'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%230d1016'%3El%3C/text%3E%3C/svg%3E"
+    />
+    <title>tslox playground</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <h1 class="brand">tslox <span>playground</span></h1>
+        <div class="actions">
+          <button id="clear-button" class="button" type="button">Clear</button>
+          <button id="run-button" class="button primary" type="button">
+            Run <kbd id="shortcut-hint">Ctrl ↵</kbd>
+          </button>
+        </div>
+      </header>
+
+      <main class="panes">
+        <section class="pane" aria-label="Editor">
+          <div class="pane-header">
+            <span class="pane-title">main.lox</span>
+            <span id="status" class="status" role="status">Ready</span>
+          </div>
+          <div id="editor-host" class="editor-host"></div>
+        </section>
+
+        <section class="pane" aria-label="Output">
+          <div class="pane-header">
+            <span class="pane-title">Output</span>
+          </div>
+          <div id="output-body" class="output-body">
+            <pre id="stdout" class="stdout" aria-live="polite"></pre>
+            <ul id="diagnostics" class="diagnostics"></ul>
+            <p id="placeholder" class="placeholder">
+              Press Run to execute your program.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -102,4 +102,6 @@ export class Lox {
   }
 }
 
-Lox.main(process.argv.slice(2));
+if (typeof require !== 'undefined' && require.main === module) {
+  Lox.main(process.argv.slice(2));
+}

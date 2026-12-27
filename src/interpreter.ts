@@ -338,6 +338,7 @@ export class Interpreter implements Visitor<Object>, StmtVisitor<void> {
         Lox.runtimeError(error);
         return;
       }
+      throw error;
     }
   }
 
@@ -353,7 +354,9 @@ export class Interpreter implements Visitor<Object>, StmtVisitor<void> {
     } catch (error) {
       if (error instanceof RuntimeError) {
         Lox.runtimeError(error);
+        return;
       }
+      throw error;
     }
   }
 

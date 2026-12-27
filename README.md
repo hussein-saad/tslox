@@ -58,6 +58,19 @@ Run a Lox script:
 pnpm start test/scope.lox
 ```
 
+## Playground
+
+You can try tslox in the browser at <https://hussein-saad.github.io/tslox/>.
+
+To run the playground locally:
+
+```bash
+pnpm install
+pnpm playground
+```
+
+Then open <http://localhost:5173/tslox/>.
+
 ## Run the tests
 
 Run all Lox script tests with one command:
@@ -71,9 +84,10 @@ The script examples are in the `test/` directory.
 ## Project layout
 
 ```text
-src/       Interpreter source code
-test/      Lox script test cases
-scripts/   Test runners
+src/        Interpreter source code
+test/       Lox script test cases
+scripts/    Test runners
+playground/ Browser playground (Vite)
 ```
 
 ## Resources
