@@ -1,6 +1,6 @@
 # tslox
 
-`tslox` is a tree-walk interpreter for the Lox language, written in TypeScript. It follows [Crafting Interpreters](https://craftinginterpreters.com/).
+`tslox` is a tree-walk interpreter for the Lox language, written in TypeScript.
 
 ## What works
 
@@ -19,6 +19,8 @@
 - Parser and runtime error reporting
 
 In this interpreter, `nil`, `false`, and `0` are treated as false. Other values are true.
+
+See [docs/spec.md](docs/spec.md) for the language specification.
 
 ## Install
 
@@ -87,10 +89,6 @@ The script examples are in the `test/` directory.
 src/        Interpreter source code
 test/       Lox script test cases
 scripts/    Test runners
+docs/       Language specification
 playground/ Browser playground (Vite)
 ```
-
-## Resources
-
-- [Crafting Interpreters](https://craftinginterpreters.com/)
-- [The Lox Language](https://craftinginterpreters.com/the-lox-language.html)
